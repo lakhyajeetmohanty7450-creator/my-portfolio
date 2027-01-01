@@ -22,13 +22,13 @@ export const PORTFOLIO_DATA = {
   aboutStatement:
     "I am currently pursuing B.Tech in Computer Science and Engineering with a focus on Artificial Intelligence and Machine Learning. I enjoy experimenting with technology, solving problems and turning ideas into real-world applications — continuously learning programming, exploring new technologies and building projects to improve my development skills.",
   contact: {
-    // Clearly identifiable placeholders until user provides real URLs/email
+    // Email & X remain placeholders until provided
     email: "placeholder.lakhyajeet@example.com",
-    github: "https://github.com/placeholder-lakhyajeet",
-    linkedin: "https://linkedin.com/in/placeholder-lakhyajeet",
+    github: "https://github.com/lakhyajeetmohanty7450-creator",
+    linkedin: "https://www.linkedin.com/in/lakhyajeet-mohanty-509658350/",
     twitter: "https://x.com/placeholder-lakhyajeet",
     availabilityNote:
-      "Open to AI/ML internships, full-stack engineering roles, and collaborative product builds. Replace placeholder links with your live handles anytime.",
+      "Open to AI/ML internships, full-stack engineering roles, and collaborative product builds.",
   },
   featuredProjects: [
     {

@@ -64,15 +64,15 @@ export function ContactSection() {
                 </button>
               </div>
               <div className="contact-meta-row">
-                <span>GitHub (Placeholder)</span>
+                <span>GitHub</span>
                 <a href={PORTFOLIO_DATA.contact.github} target="_blank" rel="noopener noreferrer">
-                  @placeholder-lakhyajeet &nearr;
+                  @lakhyajeetmohanty7450-creator &nearr;
                 </a>
               </div>
               <div className="contact-meta-row">
-                <span>LinkedIn (Placeholder)</span>
+                <span>LinkedIn</span>
                 <a href={PORTFOLIO_DATA.contact.linkedin} target="_blank" rel="noopener noreferrer">
-                  in/placeholder-lakhyajeet &nearr;
+                  in/lakhyajeet-mohanty &nearr;
                 </a>
               </div>
               <div className="contact-meta-row">

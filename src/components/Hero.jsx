@@ -251,7 +251,7 @@ export function Hero({ loaderDone, onOpenSnake }) {
               target="_blank"
               rel="noopener noreferrer"
               className="social-box"
-              aria-label="GitHub profile (placeholder link)"
+              aria-label="GitHub profile"
               onClick={() => playSfx("click")}
             >
               <Github className="social-icon" size={32} strokeWidth={1.5} />
@@ -296,7 +296,7 @@ export function Hero({ loaderDone, onOpenSnake }) {
               target="_blank"
               rel="noopener noreferrer"
               className="social-box"
-              aria-label="LinkedIn profile (placeholder link)"
+              aria-label="LinkedIn profile"
               onClick={() => playSfx("click")}
             >
               <Linkedin className="social-icon" size={32} strokeWidth={1.5} />
