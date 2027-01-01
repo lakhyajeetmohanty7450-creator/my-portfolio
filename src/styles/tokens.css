@@ -1,0 +1,134 @@
+:root {
+  --container-spacing: 2.5rem;
+  --gap-56: 3.5rem;
+  --br-sm: 4px;
+  --nav-height: 6.25rem;
+  --box-size: calc((100vw - var(--container-spacing) * 2) / 8);
+
+  --font-display: "Instrument Serif", Georgia, serif;
+  --font-body: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "Space Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --font-s-h1: var(--box-size);
+  --font-s-h2: 2.25rem;
+  --font-s-body: 1rem;
+  --font-s-mono: 0.875rem;
+  --ease-out: cubic-bezier(0.2, 1, 0.36, 1);
+
+  /* Low-Key Studio Lighting — Theme 1 (Obsidian & Warm Ivory) */
+  --color-primary-t1: #f3efe6;
+  --color-primary-2-t1: #d8d1c2;
+  --color-white-t1: #070709;
+  --color-border-light-t1: rgba(243, 239, 230, 0.06);
+  --color-border-t1: rgba(243, 239, 230, 0.13);
+  --color-box-t1: #0d0d11;
+  --rim-light-t1: radial-gradient(circle at 50% 20%, rgba(243, 239, 230, 0.09), transparent 62%);
+
+  /* Low-Key Studio Lighting — Theme 2 (Deep Slate & Cool Mist) */
+  --color-primary-t2: #dce8ef;
+  --color-primary-2-t2: #9ec0d1;
+  --color-white-t2: #081116;
+  --color-border-light-t2: rgba(220, 232, 239, 0.07);
+  --color-border-t2: rgba(158, 192, 209, 0.16);
+  --color-box-t2: #0e1a22;
+  --rim-light-t2: radial-gradient(circle at 60% 30%, rgba(125, 185, 214, 0.11), transparent 62%);
+
+  /* Low-Key Studio Lighting — Theme 3 (Deep Oxblood & Parchment) */
+  --color-primary-t3: #f2e4da;
+  --color-primary-2-t3: #e39d92;
+  --color-white-t3: #140809;
+  --color-border-light-t3: rgba(242, 228, 218, 0.07);
+  --color-border-t3: rgba(227, 157, 146, 0.18);
+  --color-box-t3: #1d0c0e;
+  --rim-light-t3: radial-gradient(circle at 40% 35%, rgba(220, 90, 75, 0.12), transparent 62%);
+
+  /* Low-Key Studio Lighting — Theme 4 (Deep Forest) */
+  --color-primary-t4: #e4f0e6;
+  --color-primary-2-t4: #8fc79a;
+  --color-white-t4: #07100a;
+  --color-border-light-t4: rgba(228, 240, 230, 0.07);
+  --color-border-t4: rgba(143, 199, 154, 0.18);
+  --color-box-t4: #0c1a10;
+  --rim-light-t4: radial-gradient(circle at 50% 30%, rgba(100, 190, 120, 0.1), transparent 62%);
+
+  --color-primary: var(--color-primary-t1);
+  --color-primary-2: var(--color-primary-2-t1);
+  --color-white: var(--color-white-t1);
+  --color-border-light: var(--color-border-light-t1);
+  --color-border: var(--color-border-t1);
+  --color-box: var(--color-box-t1);
+  --color-secondary: var(--color-white-t1);
+  --rim-light: var(--rim-light-t1);
+}
+
+:root[data-theme="theme-2"],
+html[data-theme="theme-2"],
+body[data-theme="theme-2"] {
+  --color-primary: var(--color-primary-t2);
+  --color-primary-2: var(--color-primary-2-t2);
+  --color-white: var(--color-white-t2);
+  --color-border-light: var(--color-border-light-t2);
+  --color-border: var(--color-border-t2);
+  --color-box: var(--color-box-t2);
+  --color-secondary: var(--color-white-t2);
+  --rim-light: var(--rim-light-t2);
+}
+
+:root[data-theme="theme-3"],
+html[data-theme="theme-3"],
+body[data-theme="theme-3"] {
+  --color-primary: var(--color-primary-t3);
+  --color-primary-2: var(--color-primary-2-t3);
+  --color-white: var(--color-white-t3);
+  --color-border-light: var(--color-border-light-t3);
+  --color-border: var(--color-border-t3);
+  --color-box: var(--color-box-t3);
+  --color-secondary: var(--color-white-t3);
+  --rim-light: var(--rim-light-t3);
+}
+
+:root[data-theme="theme-4"],
+html[data-theme="theme-4"],
+body[data-theme="theme-4"] {
+  --color-primary: var(--color-primary-t4);
+  --color-primary-2: var(--color-primary-2-t4);
+  --color-white: var(--color-white-t4);
+  --color-border-light: var(--color-border-light-t4);
+  --color-border: var(--color-border-t4);
+  --color-box: var(--color-box-t4);
+  --color-secondary: var(--color-white-t4);
+  --rim-light: var(--rim-light-t4);
+}
+
+@media (min-width: 2400px) {
+  :root {
+    --box-size: calc((100vw - var(--container-spacing) * 2) / 10);
+  }
+}
+
+@media (max-width: 1080px) {
+  :root {
+    --container-spacing: 1.5rem;
+    --box-size: calc((100vw - var(--container-spacing) * 2) / 6);
+    --font-s-h1: calc(var(--box-size) * 2 / 3);
+    --font-s-h2: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --nav-height: 4.5rem;
+    --box-size: calc((100vw - var(--container-spacing) * 2) / 4);
+    --font-s-h1: calc(var(--box-size) * 0.7);
+    --font-s-mono: 0.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --container-spacing: 1rem;
+    --box-size: calc((100vw - var(--container-spacing) * 2) / 3);
+    --font-s-h1: calc(var(--box-size) * 2 / 3);
+    --font-s-mono: 0.6875rem;
+  }
+}
